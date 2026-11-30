@@ -1,0 +1,7 @@
+FIHIRANA ADVANTISTA - nouvelle version (Android 5.0 et plus)
+
+1) Rapide : copier dist/index.html sur le telephone et l'ouvrir avec Chrome (fonctionne hors ligne).
+2) Application installable : ouvrir le dossier "android" dans Android Studio (Hedgehog ou plus recent),
+   attendre la synchronisation Gradle, puis Build > Build APK(s).
+   L'APK produit s'installe sur Android 5.0 / 5.1 et plus.
+Le son des chants est lu en streaming (internet necessaire uniquement pour l'audio).

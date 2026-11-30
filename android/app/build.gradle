@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.nyhafatro.fihirana.pro'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.nyhafatro.fihirana.pro"
+        minSdk 21          // Android 5.0 et 5.1 compatibles
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
